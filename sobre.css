@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.topo {
+    display: flex;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #331f19;
+    color: #d7e2c5;
+}
+
+.logo {
+    height: 80px;
+    color: transparent;
+}
+
+.texto-centro {
+    text-align: left;
+    flex: 1;
+}
+
+.texto-centro h1 {
+    font-size: 30px;
+    margin: 0;
+}
+
+body {
+   background-color: #F4F0EA;
+    color: rgba(78, 121, 78, 0.753);
+    font-family: "Cabin", sans-serif;
+    font-weight: 400;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}   
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.sobre h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.sobre h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.texto-inicial {
+    display: flex;
+    flex-direction: column;
+    text-align: justify;
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+
+.oque h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.texto-centro {
+    display: flex;
+    flex-direction: column;
+    text-align: justify;
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+
+.fazemos h3{
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.texto-final {
+    display: flex;
+    flex-direction: column;
+    text-align: justify;
+    font-size: 20px;
+    margin-bottom: 40px;   
+}
+
+footer {
+    background-color: #331f19;
+    color: #F4F0EA;
+    padding: 20px;
+    text-align: center;
+}
+
+.paragrafo-footer {
+    color: #F4F0EA;
+}
